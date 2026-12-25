@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel Pavela — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #f4f2ec;
+      --paper: #ffffff;
+      --ink: #141619;
+      --secondary: #434852;
+      --muted: #686e7a;
+      --rule: #ddd8cc;
+      --accent: #1d4ed8;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13.5px;
+      line-height: 1.48;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      font: 600 13px "Plus Jakarta Sans", sans-serif;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .toolbar a {
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid var(--rule);
+    }
+
+    .toolbar button {
+      background: var(--ink);
+      color: #fff;
+      border: 0;
+    }
+
+    .toolbar button:hover {
+      background: var(--accent);
+    }
+
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 2.4rem 2.6rem;
+      box-shadow: 0 18px 40px -24px rgba(20, 22, 25, 0.18);
+    }
+
+    header {
+      padding-bottom: 1rem;
+      border-bottom: 2px solid var(--ink);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Instrument Serif", Georgia, serif;
+      font-size: 2.75rem;
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .contact {
+      text-align: right;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11.2px;
+      font-weight: 500;
+      color: var(--secondary);
+      line-height: 1.68;
+      flex-shrink: 0;
+    }
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    section {
+      margin-top: 1.15rem;
+    }
+
+    h2 {
+      margin: 0 0 0.55rem;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      padding-bottom: 0.25rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .entry {
+      margin-bottom: 0.72rem;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .title {
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+
+    .sub {
+      font-weight: 500;
+      color: var(--secondary);
+    }
+
+    .date {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    ul {
+      margin: 0.25rem 0 0;
+      padding-left: 1.15rem;
+      color: var(--secondary);
+    }
+
+    li {
+      margin-bottom: 0.16rem;
+    }
+
+    .skills-row {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 0.35rem 1rem;
+      font-size: 12.8px;
+      color: var(--secondary);
+    }
+
+    .skills-row strong {
+      color: var(--ink);
+      font-size: 12.3px;
+    }
+
+    @media (max-width: 640px) {
+      .sheet { padding: 1.5rem 1.25rem; }
+      header { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+      .contact { text-align: left; }
+      .row { flex-direction: column; gap: 0.1rem; }
+      .skills-row { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      @page { size: A4; margin: 11mm; }
+      body { padding: 0; background: #fff; font-size: 11.4px; line-height: 1.4; }
+      .toolbar { display: none !important; }
+      .sheet {
+        max-width: none;
+        border: 0;
+        border-radius: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+      h1 { font-size: 2.3rem; }
+      section { margin-top: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">← Back to Portfolio</a>
+    <button type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <article class="sheet">
+    <header>
+      <div>
+        <h1>Daniel Pavela</h1>
+        <div class="sub" style="margin-top:0.25rem;font-size:13px;">Computer Science Student · Software Engineer · <span style="white-space:nowrap">Co-Founder</span></div>
+      </div>
+      <div class="contact">
+        <div>Melbourne, Australia</div>
+        <div><a href="mailto:daniel.pavela@gmail.com">daniel.pavela@gmail.com</a></div>
+        <div>
+          <a href="https://linkedin.com/in/daniel-pavela-876515392">linkedin.com/in/daniel-pavela-876515392</a> ·
+          <a href="https://github.com/daniel071">github.com/daniel071</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="row">
+          <div><span class="title">Bachelor of Computer Science (Professional)</span> — <span class="sub">RMIT University, Melbourne</span></div>
+          <div class="date">Mar 2025 – Nov 2027</div>
+        </div>
+        <ul>
+          <li><strong>3.9 / 4.0 GPA</strong> (11 High Distinctions across 14 courses, 192 credit units); invited to the <strong>RMIT Dean’s List</strong> (top 3% of cohort).</li>
+          <li><strong>#1 Computer Science Student at RMIT (2025)</strong> — recipient of the <strong>Robert Asche Award</strong> scholarship.</li>
+          <li>Top 0.5% in Algorithms &amp; Analysis (1,000+ students) and 100% on Operating Systems multithreading &amp; memory management assignments.</li>
+          <li>Appointed <strong>RMIT Peer Mentor</strong> supporting fellow Computer Science students.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <div><span class="title">Apple Foundation Program</span> — <span class="sub">RMIT University, Melbourne</span></div>
+          <div class="date">Feb 2026 – Nov 2026</div>
+        </div>
+        <ul>
+          <li>Designed and developed <em>Normie</em>, a SwiftUI iOS app helping travellers learn social and cultural norms; pitched to Apple representatives and RMIT Open Day attendees.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="entry">
+        <div class="row">
+          <div><span class="title">Anchr</span> — <span class="sub">visionOS, Python, FastAPI, Next.js</span></div>
+          <div class="date">Sep 2026</div>
+        </div>
+        <ul>
+          <li><strong>Winner, Apple Developer Hackathon.</strong> Built a visionOS app transforming familiar photos and narration into calming spatial experiences for people living with dementia.</li>
+          <li>Contributed to ideation and designed the AI pipeline converting personal photos and video into immersive scenes.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <div><span class="title">AIgument</span> — <span class="sub">Python, FastAPI, Next.js, Anthropic API</span></div>
+          <div class="date">Mar 2026</div>
+        </div>
+        <ul>
+          <li>Built a full-stack AI debate platform enabling real-time arguments between Claude agents; engineered prompts and the FastAPI backend bridging Next.js to AI endpoints.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <div><span class="title">Normie</span> — <span class="sub">Swift, SwiftUI, Xcode</span></div>
+          <div class="date">Feb 2026</div>
+        </div>
+        <ul>
+          <li>Designed backend architecture for organising country-specific norm data and built clean SwiftUI navigation views; presented at the <strong>/dev/worlds</strong> developer conference.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="entry">
+        <div class="row">
+          <div><span class="title">Co-Founder</span> — <span class="sub">Kupaeli Software Solutions · Melbourne</span></div>
+          <div class="date">Jul 2026 – Present</div>
+        </div>
+        <ul>
+          <li>Co-founded a software company with two CS peers; launched <strong>Radar</strong> (ML-powered financial news app) and <strong>MortgageMate</strong> (AI workflow automation for mortgage brokers).</li>
+          <li>Lead user discovery, outreach, marketing, and investor pitches to validate and prioritise product features.</li>
+          <li>Translate small-business bottlenecks into measurable software requirements and shipped web and mobile products.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <div><span class="title">Software Engineer</span> — <span class="sub">RMIT Rover Team · Melbourne</span></div>
+          <div class="date">Apr 2026 – Present</div>
+        </div>
+        <ul>
+          <li>Write low-level C++ hardware interfaces controlling a Moon rover for an international university competition.</li>
+          <li>Designed a custom rover controller system integrating software commands directly with onboard electronics.</li>
+          <li>Mentor newer members on embedded software design, debugging, and hardware integration.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <div><span class="title">Maths &amp; English Tutor</span> — <span class="sub">Success Tutoring · Melbourne</span></div>
+          <div class="date">Feb 2026 – Present</div>
+        </div>
+        <ul>
+          <li>Deliver personalised Maths and English tutoring helping improve student grades by up to 40%.</li>
+          <li>Manage simultaneous sessions of 5–10 students, supporting up to 50 students per week.</li>
+          <li>Adapt explanations and pacing to each student's individual learning style across primary and secondary levels.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <div><span class="title">Maths, Science &amp; English Tutor</span> — <span class="sub">VASSS Tutoring · Melbourne</span></div>
+          <div class="date">Aug 2025 – Feb 2026</div>
+        </div>
+        <ul>
+          <li>Delivered personalised 1-on-1 tutoring across primary, secondary, and VCE cohorts.</li>
+          <li>Developed custom lesson plans tailored to each student's learning style, pace, and strengths.</li>
+          <li>Broke down complex exam topics into step-by-step explanations to build independent problem-solving.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Leadership &amp; Community</h2>
+      <ul>
+        <li><strong>NATO Locked Shields Cybersecurity Team:</strong> Fusion/administrative team managing cross-unit communication and incident-response documentation.</li>
+        <li><strong>RMIT Student &amp; CSIT Committees:</strong> Community events, programming workshops, and peer support.</li>
+        <li><strong>IT Technician (Geek Republic):</strong> Customer-facing hardware/software diagnostics and technical support in Melbourne.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-row">
+        <strong>Languages</strong>
+        <span>Python, C++, C, TypeScript, Swift, Rust, Java, Go, SQL, Assembly</span>
+        <strong>Web &amp; Mobile</strong>
+        <span>React, Next.js, Tailwind CSS, FastAPI, SwiftUI, visionOS, Xcode</span>
+        <strong>AI &amp; Data</strong>
+        <span>Anthropic API, PyTorch, scikit-learn, pandas, matplotlib, Prompt Engineering</span>
+        <strong>Cloud &amp; Systems</strong>
+        <span>AWS (Lambda, DynamoDB, API Gateway, EC2/ECS, S3), Linux, Git, JUnit 5, UML</span>
+      </div>
+    </section>
+  </article>
+</body>
+</html>

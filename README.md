@@ -1,9 +1,27 @@
-# pavela.net
-[![Website pavela.net](https://img.shields.io/website-up-down-green-red/https/pavela.net)](https://pavela.net/)
-[![GPLv3 license](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+# Daniel Pavela — Personal Portfolio
 
-This is the source code for the website hosted at [pavela.net](https://pavela.net)!
+A static, zero-build personal portfolio website showcasing Daniel Pavela's projects, academic achievements, experience, open-source work, and resume.
 
-![The new design](icons/screenshotModern.png)
+## Structure
 
-![The classic design](https://raw.githubusercontent.com/daniel071/images-for-readme/master/Screenshot%20from%202020-07-16%2012-54-32.png)
+- `index.html` — Main single-page portfolio (Hero, Metrics, Selected Work with case-study modal, Achievements, Experience, Open Source, Contact)
+- `resume.html` — Dedicated 1-page A4 resume view (`Print / Save as PDF`)
+- `styles.css` — Editorial light/dark design system (`Instrument Serif`, `Plus Jakarta Sans`)
+- `data.js` — All structured portfolio content in one easy-to-edit file
+- `app.js` — Project/course filters, case-study modal, SVG blueprint diagrams, theme toggle, copy email, scroll reveals, and live GitHub stat hydration
+- `assets/daniel.jpeg` — 800×800 portrait
+
+## Preview Locally
+
+No install or build step needed — open `index.html` directly, or run a quick local server:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Customize
+
+- Edit `data.js` to add new projects, roles, courses, or links (for example, adding a live URL for **Anchr**).
+- To deploy on `pavela.net`, GitHub Pages, Netlify, or Cloudflare Pages, publish the contents of this folder as static assets.
