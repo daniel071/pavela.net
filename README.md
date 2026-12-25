@@ -1,6 +1,6 @@
 # Daniel Pavela — Personal Portfolio
 
-A personal portfolio website showcasing my projects, academic achievements, experience, open-source work, and resume.
+A personal portfolio website showcasing my projects, academic achievements, experience, open-source work, and resume. Deployed to [danielpavela.pages.dev](danielpavela.pages.dev)
 <img width="1274" height="687" alt="image" src="https://github.com/user-attachments/assets/ca920e96-52fb-470c-b08a-789b455a075b" />
 
 ## Structure
