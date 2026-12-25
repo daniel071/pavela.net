@@ -325,25 +325,31 @@ button {
 
 .brand {
   display: inline-flex;
-  align-items: center;
-  gap: 0.65rem;
-  font-weight: 700;
-  font-size: 0.95rem;
-  letter-spacing: -0.02em;
+  align-items: baseline;
+  text-decoration: none;
+  padding-block: 0.15rem;
 }
 
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 30px;
-  height: 30px;
-  border-radius: 9px;
-  background: var(--ink);
-  color: var(--bg);
+.brand-wordmark {
   font-family: var(--font-display);
-  font-size: 1.05rem;
+  font-size: 1.72rem;
   font-weight: 400;
   line-height: 1;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  transition: color 0.2s var(--ease);
+}
+
+.brand-dot {
+  color: var(--accent);
+  font-style: normal;
+  display: inline-block;
+  margin-left: 0.01em;
+  transition: transform 0.25s var(--ease), color 0.2s var(--ease);
+}
+
+.brand:hover .brand-dot {
+  transform: translateY(-2px);
 }
 
 .nav-links {

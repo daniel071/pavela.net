@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#141619"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5"/>
+  <text
+    x="26"
+    y="45.5"
+    text-anchor="middle"
+    fill="#f6f4ef"
+    font-family="Instrument Serif, Georgia, 'Times New Roman', serif"
+    font-size="42"
+    font-weight="400"
+    letter-spacing="-1"
+  >d</text>
+  <circle cx="48" cy="41.5" r="4.6" fill="#4f86ff"/>
+</svg>
